@@ -1,6 +1,6 @@
 <h1 align="center">👋 Olá, eu sou Cauan Alves Pinho</h1>
 
-<h3 align="center">💻 Desenvolvedor | 🇧🇷 Brasil</h3>
+<h3 align="center">💻 Desenvolvedor em formação | 🇧🇷 Brasil</h3>
 
 <p align="center">
 Seja muito bem-vindo ao meu perfil do GitHub! 🚀  
@@ -14,7 +14,8 @@ Aqui você vai encontrar alguns dos meus projetos, estudos e experimentos na ár
 - 👨‍💻 Nome: **Cauan Alves Pinho**
 - 🇧🇷 País: **Brasil**
 - 🎓 Formação: **Sistemas de Informação**
-- 📚 Sempre aprendendo novas tecnologias
+- 📊 Objetivo: **Me tornar um Cientista de Dados**
+- 📚 Sempre aprendendo novas tecnologias e explorando o mundo dos dados
 
 ---
 
@@ -32,15 +33,6 @@ Aqui você vai encontrar alguns dos meus projetos, estudos e experimentos na ár
 
 ---
 
-## 📊 Estatísticas do GitHub
-
-<p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=radical"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&theme=radical"/>
-</p>
-
----
-
 ## ✨ Mensagem
 
 <p align="center">
@@ -49,5 +41,5 @@ Sinta-se à vontade para explorar meus projetos e acompanhar minha evolução na
 </p>
 
 <p align="center">
-🚀 **Seja sempre bem-vindo!**
+🚀 <b>Seja sempre bem-vindo!</b>
 </p>
